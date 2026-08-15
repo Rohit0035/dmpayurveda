@@ -354,8 +354,7 @@ const CheckoutPage = () => {
 
 
                 <Button
-                  color="success"
-                  size="sm"
+                  className="btn btn-primary btn-sm"
                   onClick={openAddAddress}
                 >
                   <FaPlus className="me-1" />
@@ -887,9 +886,7 @@ const CheckoutPage = () => {
               {/* PLACE ORDER */}
 
               <Button
-                color="success"
-                size="lg"
-                className="w-100 mt-4"
+                className="w-100 mt-4 btn btn-primary"
                 onClick={placeOrder}
               >
 

@@ -23,21 +23,21 @@ const menuData = [
       {
         title: "Categories",
         items: [
-          { label: "Oil", path: "/property" },
-          { label: "Capsule ", path: "/property" },
-          { label: "Powder ", path: "/property" },
-          { label: "Majoon", path: "/property" },
+          { label: "Oil", path: "/collections" },
+          { label: "Capsule ", path: "/collections" },
+          { label: "Powder ", path: "/collections" },
+          { label: "Majoon", path: "/collections" },
         ],
       },
     ],
   },
   {
     name: "Offers",
-    path: "/offers",
+    path: "/offer",
   },
    {
     name: "Build your box",
-    path: "/build-your-box",
+    path: "/build-your-own-box",
   },
   {
     name: "Help",

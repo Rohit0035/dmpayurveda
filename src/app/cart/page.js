@@ -106,7 +106,148 @@ const CartPage = () => {
 
               <CardBody className="p-2">
 
-                <Row className="align-items-start">
+                <Row className="align-items-start  mb-3">
+
+                  {/* PRODUCT IMAGE */}
+                  <Col xs="2">
+
+                    <img
+                      src={product.image?.src || product.image}
+                      alt={product.name}
+                      className="img-fluid"
+                      style={{
+                        maxHeight: "90px",
+                        objectFit: "contain",
+                      }}
+                    />
+
+                  </Col>
+
+
+                  {/* PRODUCT DETAILS */}
+                  <Col xs="10">
+
+                    <div className="d-flex justify-content-between align-items-start">
+
+                      <h6 className="mb-1 fw-semibold">
+
+                        {product.name},{" "}
+
+                        <span className="fw-normal">
+                          {product.packText}
+                        </span>
+
+                      </h6>
+
+
+                      <Button
+                        color="link"
+                        size="sm"
+                        className="p-1 text-secondary"
+                        onClick={removeProduct}
+                      >
+                        <FaTrashAlt size={14} />
+                      </Button>
+
+                    </div>
+
+
+                    {/* ================= BENEFITS ================= */}
+                    <div className="d-flex flex-wrap gap-3 small mb-3">
+
+                      <span className="text-success">
+
+                        <FaCheck
+                          size={10}
+                          className="me-1"
+                        />
+
+                        Supports Metabolism
+
+                      </span>
+
+
+                      <span className="text-success">
+
+                        <FaCheck
+                          size={10}
+                          className="me-1"
+                        />
+
+                        Supports Recovery
+
+                      </span>
+
+
+                      <span className="text-success">
+
+                        <FaCheck
+                          size={10}
+                          className="me-1"
+                        />
+
+                        Boosts Energy
+
+                      </span>
+
+                    </div>
+
+
+                    {/* ================= PRICE ================= */}
+                    <div className="small mb-2">
+
+                      <span className="text-secondary">
+                        MRP:
+                      </span>{" "}
+
+                      <del className="text-secondary">
+                        ₹{product.mrp.toLocaleString()}
+                      </del>{" "}
+
+                      <strong className="text-dark">
+                        ₹{product.price.toLocaleString()}
+                      </strong>
+
+                    </div>
+
+
+                    {/* ================= QUANTITY ================= */}
+                    <div
+                      className="d-flex border rounded overflow-hidden"
+                      style={{ width: "100px" }}
+                    >
+
+                      <Button
+                        color="light"
+                        size="sm"
+                        className="border-0 rounded-0 px-2"
+                        onClick={decreaseQuantity}
+                      >
+                        <FaMinus size={8} />
+                      </Button>
+
+
+                      <div className="d-flex align-items-center justify-content-center flex-grow-1 small">
+                        {quantity}
+                      </div>
+
+
+                      <Button
+                        color="light"
+                        size="sm"
+                        className="border-0 rounded-0 px-2"
+                        onClick={increaseQuantity}
+                      >
+                        <FaPlus size={8} />
+                      </Button>
+
+                    </div>
+
+                  </Col>
+
+                </Row>
+
+                <Row className="align-items-start mb-3">
 
                   {/* PRODUCT IMAGE */}
                   <Col xs="2">
@@ -294,8 +435,7 @@ const CartPage = () => {
 
 
                   <Button
-                    color="success"
-                    size="sm"
+                    className="btn btn-primary btn-sm"
                     onClick={handleUpgrade}
                   >
                     UPGRADE
@@ -339,9 +479,7 @@ const CartPage = () => {
 
 
                   <Button
-                    color="success"
-                    size="sm"
-                    className="mt-2"
+                    className="mt-2 btn btn-primary btn-sm"
                     onClick={handleApplyOffer}
                   >
                     APPLY
@@ -492,13 +630,13 @@ const CartPage = () => {
 
 
             {/* ================= ENTER ADDRESS ================= */}
-            <Button
-              color="success"
-              className="w-100 mt-2 py-2 fw-semibold"
+            <Link
+               href="/checkout"
+              className="w-100 mt-2 py-2 fw-semibold btn btn-primary border-0"
               onClick={handleEnterAddress}
             >
               ENTER ADDRESS
-            </Button>
+            </Link>
 
 
             {/* ================= POLICY ================= */}

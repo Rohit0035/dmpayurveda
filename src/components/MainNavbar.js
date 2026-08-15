@@ -89,7 +89,7 @@ export default function MainNavbar() {
 
       {/* === Main Navbar === */}
       <Navbar expand="lg" className="smart-navbar bg-white shadow-sm py-1">
-        <div className="container">
+        <div className="container px-0">
           <div className="">
             {/* === Mobile Toggle === */}
             <div className="d-flex align-items-center w-100">
@@ -120,7 +120,7 @@ export default function MainNavbar() {
                   </Link>
                 </span>
                 <span className="position-relative">
-                  <Link href="#" className="text-st">
+                  <Link href="/cart" className="text-st">
                     <FaShoppingCart size={20} />
                   </Link>
                   <div className="counter">
@@ -217,7 +217,7 @@ export default function MainNavbar() {
                   </Link>
                 </span>
                 <span className="position-relative">
-                  <Link href="#" className="text-st">
+                  <Link href="/cart" className="text-st">
                     <FaShoppingCart size={20} />
                   </Link>
                   <div className="counter">

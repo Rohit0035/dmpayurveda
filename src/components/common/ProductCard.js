@@ -65,7 +65,7 @@ const ProductCard = ({ product }) => {
             >
 
                 <div
-                    className="text-white text-center small px-2 py-1 rounded bg-success"
+                    className="text-white text-center small px-2 py-1 rounded btn-primary"
                     style={{
                         position: "absolute",
                         top: "8px",
@@ -77,7 +77,7 @@ const ProductCard = ({ product }) => {
                 >
                     {product.topLabel}
                 </div>
-                <Link href="/">
+                <Link href="/product-detail">
                     <Image
                         src={product.image}
                         alt={product.name}
@@ -111,7 +111,7 @@ const ProductCard = ({ product }) => {
                 <h6
                     className="mb-2 st-txt-o fw-bold"
                 >
-                    <Link href="/" className="text-dark">
+                    <Link href="/product-detail" className="text-dark">
                         {product.name}
                     </Link>
                 </h6>

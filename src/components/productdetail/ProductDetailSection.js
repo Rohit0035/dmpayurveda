@@ -687,9 +687,9 @@ const ProductDetailSection = () => {
 
                                 <div
                                     className="d-flex align-items-center border rounded-2"
-                                    style={{
-                                        height: "48px",
-                                    }}
+                                    // style={{
+                                    //     height: "48px",
+                                    // }}
                                 >
                                     <Button
                                         color="white"
@@ -718,27 +718,23 @@ const ProductDetailSection = () => {
                                     </Button>
                                 </div>
 
-                                <Button
-                                    color="success"
-                                    className="flex-grow-1 fw-bold"
-                                    style={{
-                                        height: "48px",
-                                    }}
+                                <Link
+                                    href="/cart"
+                                    className=" fw-bold btn btn-primary border-0 px-5"
+                                   
                                 >
                                     <FaShoppingCart className="me-2" />
                                     Add to Cart
-                                </Button>
+                                </Link>
 
-                                <Button
-                                    color="warning"
-                                    className="fw-bold px-4"
-                                    style={{
-                                        height: "48px",
-                                    }}
+                                <Link
+                                    href="/checkout"
+                                    className="fw-bold px-4 btn bg-st border-0"
+                                   
                                 >
                                     <FaBolt className="me-2" />
                                     Buy Now
-                                </Button>
+                                </Link>
 
                             </div>
 
