@@ -152,7 +152,7 @@ const VerifyOtp = ({
                 >
                     <FaShieldAlt
                         size={26}
-                        className="text-success"
+                        className="text-st"
                     />
                 </div>
                 <h4 className="fw-bold">
@@ -213,8 +213,7 @@ const VerifyOtp = ({
                 )}
                 <Button
                     type="submit"
-                    color="success"
-                    className="w-100 py-2 fw-semibold rounded-pill"
+                    className="w-100 py-2 fw-semibold rounded-pill btn btn-primary"
                 >
                     Verify & Continue
                 </Button>

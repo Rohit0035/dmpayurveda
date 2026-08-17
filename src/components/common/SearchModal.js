@@ -14,13 +14,13 @@ import PerfectScrollbar from "react-perfect-scrollbar";
 
 import {
     FaSearch,
-    FaShoppingCart,
     FaTimes,
     FaChevronDown,
 } from "react-icons/fa";
 
 import ProductCard from "@/components/common/ProductCard";
 import products from "@/data/products";
+
 const categories = [
     {
         id: "new",
@@ -68,8 +68,10 @@ const SearchModal = ({ isOpen, toggle }) => {
     const [search, setSearch] = useState("");
     const [selectedCategory, setSelectedCategory] =
         useState("all");
+
     const [visibleCount, setVisibleCount] =
         useState(6);
+
     const filteredProducts = useMemo(() => {
         const keyword = search.trim().toLowerCase();
 
@@ -102,13 +104,12 @@ const SearchModal = ({ isOpen, toggle }) => {
             0,
             visibleCount
         );
+
     const handleSearch = (e) => {
         setSearch(e.target.value);
 
-        // Every new search starts from 6
         setVisibleCount(6);
     };
-
 
     const handleCategory = (category) => {
         setSelectedCategory(category);
@@ -128,52 +129,87 @@ const SearchModal = ({ isOpen, toggle }) => {
         setVisibleCount(6);
     };
 
+    /*
+     * Close modal and reset search state.
+     * Your existing functionality remains the same.
+     */
+    const handleClose = () => {
+        handleClear();
+        toggle();
+    };
+
     return (
         <Modal
             isOpen={isOpen}
-            toggle={toggle}
+            toggle={handleClose}
             centered
             size="xl"
             scrollable
-            contentClassName="border-0 rounded-4"
+            contentClassName="border-0 rounded-4 overflow-hidden"
         >
-            <div className="p-2 border-bottom">
+
+            <div className="p-2 border-bottom bg-white">
+
                 <div className="d-flex align-items-center gap-2">
+
                     <div className="position-relative flex-grow-1">
+
                         <FaSearch
                             className="position-absolute top-50 translate-middle-y text-muted"
                             style={{
                                 left: "12px",
                                 fontSize: "12px",
+                                zIndex: 2,
                             }}
                         />
+
                         <Input
                             value={search}
                             onChange={handleSearch}
-                            placeholder="Search for.."
-                            className="bg-light border-0 shadow-none ps-5"
+                            placeholder="Search for products..."
+                            className="bg-light border-0 shadow-none ps-5 pe-5"
                         />
+
                         {search && (
                             <button
                                 type="button"
                                 onClick={() =>
                                     setSearch("")
                                 }
-                                className="position-absolute top-50 end-0 translate-middle-y border-0"
+                                className="position-absolute top-50 end-0 translate-middle-y border-0 bg-transparent text-muted px-3"
+                                aria-label="Clear search"
                             >
                                 <FaTimes size={11} />
                             </button>
                         )}
+
                     </div>
+                    <Button
+                        type="button"
+                        color="light"
+                        onClick={handleClose}
+                        className="d-flex align-items-center justify-content-center border rounded-circle p-0 flex-shrink-0"
+                        style={{
+                            width: "36px",
+                            height: "36px",
+                        }}
+                        aria-label="Close search"
+                    >
+                        <FaTimes size={14} />
+                    </Button>
+
                 </div>
+
             </div>
+
             <ModalBody className="p-2 p-md-3">
+
                 <PerfectScrollbar>
                     <div className="mb-3">
+
                         <div className="d-flex justify-content-between align-items-center mb-2">
-                            <h5
-                                className="mb-0 fw-semibold"
-                            >
+
+                            <h5 className="mb-0 fw-semibold">
                                 Discover solutions for better health
                             </h5>
 
@@ -190,13 +226,18 @@ const SearchModal = ({ isOpen, toggle }) => {
                                         Clear
                                     </button>
                                 )}
+
                         </div>
+
                         <div className="d-flex flex-wrap gap-1">
+
                             {categories.map(
                                 (category) => {
+
                                     const active =
                                         selectedCategory ===
                                         category.id;
+
                                     return (
                                         <Button
                                             key={
@@ -242,30 +283,31 @@ const SearchModal = ({ isOpen, toggle }) => {
                                     );
                                 }
                             )}
-                        </div>
-                    </div>
-                    <div className="d-flex justify-content-between align-items-center mb-2">
-                        <h5
-                            className="mb-0 fw-semibold"
 
-                        >
+                        </div>
+
+                    </div>
+
+                    <div className="d-flex justify-content-between align-items-center mb-2">
+
+                        <h5 className="mb-0 fw-semibold">
                             {search
                                 ? `Search results for "${search}"`
                                 : "Explore our Best Sellers"}
                         </h5>
-                        <span
-                            className=" small"
 
-                        >
+                        <span className="small text-muted">
                             {
                                 filteredProducts.length
                             }{" "}
                             products
                         </span>
+
                     </div>
-                    {visibleProducts.length >
-                        0 ? (
+
+                    {visibleProducts.length > 0 ? (
                         <Row className="g-2">
+
                             {visibleProducts.map(
                                 (product) => (
                                     <Col
@@ -276,27 +318,32 @@ const SearchModal = ({ isOpen, toggle }) => {
                                         }
                                     >
                                         <ProductCard
-                                            product={product}
+                                            product={
+                                                product
+                                            }
                                         />
                                     </Col>
                                 )
                             )}
+
                         </Row>
                     ) : (
+
                         <div className="text-center py-5">
+
                             <FaSearch
                                 size={30}
                                 className="text-muted mb-3"
                             />
+
                             <h6>
                                 No products found
                             </h6>
-                            <p
-                                className="small"
 
-                            >
+                            <p className="small text-muted">
                                 Try another search.
                             </p>
+
                             <Button
                                 color="success"
                                 outline
@@ -308,13 +355,16 @@ const SearchModal = ({ isOpen, toggle }) => {
                             >
                                 Clear Search
                             </Button>
+
                         </div>
                     )}
                     {visibleCount <
                         filteredProducts.length && (
                             <div className="text-center mt-4 mb-2">
+
                                 <Button
-                                    className="border rounded-pill px-4 btn btn-primay btn-sm"
+                                    color="light"
+                                    className="border rounded-pill px-4 btn-sm"
                                     onClick={
                                         handleViewMore
                                     }
@@ -331,7 +381,9 @@ const SearchModal = ({ isOpen, toggle }) => {
                         )}
 
                 </PerfectScrollbar>
+
             </ModalBody>
+
         </Modal>
     );
 };

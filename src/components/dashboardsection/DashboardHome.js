@@ -25,7 +25,7 @@ const DashboardHome = () => {
         <>
             <div className="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-4">
                 <div>
-                    <small className="text-uppercase text-primary fw-semibold">
+                    <small className="text-uppercase text-st fw-semibold">
                         Overview
                     </small>
 
@@ -40,7 +40,7 @@ const DashboardHome = () => {
 
                 <div className="d-flex align-items-center gap-2">
                     <div className="bg-light rounded-circle p-2">
-                        <FaCalendarAlt className="text-primary" />
+                        <FaCalendarAlt className="text-st" />
                     </div>
 
                     <div>
@@ -77,7 +77,7 @@ const DashboardHome = () => {
                                 <div className="bg-primary bg-opacity-10 rounded-3 p-3">
                                     <FaShoppingBag
                                         size={22}
-                                        className="text-primary"
+                                        className="text-st"
                                     />
                                 </div>
                             </div>
@@ -120,7 +120,7 @@ const DashboardHome = () => {
                                 <div className="bg-primary bg-opacity-10 rounded-circle p-3">
                                     <FaUser
                                         size={20}
-                                        className="text-primary"
+                                        className="text-st"
                                     />
                                 </div>
 
@@ -175,7 +175,7 @@ const DashboardHome = () => {
 
                                 <small className="fw-semibold d-flex align-items-start gap-2">
                                     <FaMapMarkerAlt
-                                        className="text-primary mt-1"
+                                        className="text-st mt-1"
                                         size={12}
                                     />
 

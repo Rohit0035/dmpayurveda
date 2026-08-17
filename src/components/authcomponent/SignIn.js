@@ -177,8 +177,7 @@ const SignIn = ({
                 )}
                 <Button
                     type="submit"
-                    color="success"
-                    className="w-100 py-2 fw-semibold rounded-pill"
+                    className="w-100 py-2 fw-semibold rounded-pill btn btn-primary"
                 >
                     Continue with OTP
                 </Button>
@@ -189,11 +188,12 @@ const SignIn = ({
                 </span>
                 <button
                     type="button"
-                    className="btn btn-link text-success fw-semibold text-decoration-none btn-sm"
+                    className="btn btn-link text-st fw-semibold text-decoration-none btn-sm"
                     onClick={onSignup}
                 >
                     Create Account
                 </button>
+                 
             </div>
 
         </>

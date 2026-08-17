@@ -1,6 +1,6 @@
 import React from "react";
 
-import { Container } from "reactstrap";
+import { Col, Container, Row } from "reactstrap";
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
@@ -20,7 +20,7 @@ const Bestsellers = () => {
 
   return (
     <section
-      className="py-5"
+      className="pb-5 pt-0"
       style={{
         background: "#fff",
       }}
@@ -33,7 +33,7 @@ const Bestsellers = () => {
             </h3>
             <p
               className="mb-0 small"
-             
+
             >
               Our most loved Ayurvedic products
             </p>
@@ -75,7 +75,6 @@ const Bestsellers = () => {
           ))}
 
         </Swiper>
-
       </Container>
     </section>
   );

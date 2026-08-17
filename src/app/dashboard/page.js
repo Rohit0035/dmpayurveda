@@ -12,6 +12,7 @@ import {
     Card,
     CardBody,
     Container,
+    Button,
 } from "reactstrap";
 import {
     FaTachometerAlt,
@@ -23,6 +24,8 @@ import {
 import AccountDetails from "@/components/dashboardsection/AccountDetails";
 import Orders from "@/components/dashboardsection/Orders";
 import DashboardHome from "@/components/dashboardsection/DashboardHome";
+import { FaArrowLeft } from "react-icons/fa6";
+import Link from "next/link";
 
 // import Wishlist from "./Wishlist";
 // import Addresses from "./Addresses";
@@ -89,34 +92,10 @@ const Dashboard = () => {
                                                 Orders
                                             </NavLink>
                                         </NavItem>
-
-                                        {/* <NavItem>
-                                            <NavLink
-                                                href="#"
-                                                active={activeTab === "4"}
-                                                onClick={(e) => {
-                                                    e.preventDefault();
-                                                    toggleTab("4");
-                                                }}
-                                            >
-                                                <FaHeart className="me-2" />
-                                                Wishlist
-                                            </NavLink>
-                                        </NavItem> */}
-
-                                        {/* <NavItem>
-                                            <NavLink
-                                                href="#"
-                                                active={activeTab === "5"}
-                                                onClick={(e) => {
-                                                    e.preventDefault();
-                                                    toggleTab("5");
-                                                }}
-                                            >
-                                                <FaMapMarkerAlt className="me-2" />
-                                                Addresses
-                                            </NavLink>
-                                        </NavItem> */}
+                                        <Button href="/" className="btn btn-light text-start ">
+                                            <FaArrowLeft className="me-2" />
+                                            Logout
+                                        </Button>
                                     </Nav>
                                 </CardBody>
                             </Card>

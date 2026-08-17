@@ -37,26 +37,24 @@ const HelpPage = () => {
   return (
     <main>
       {/* Hero */}
-      <section className="bg-light py-5">
+      <section className="bg-st py-5">
         <Container>
           <Row className="align-items-center">
             <Col lg="7" md="8">
               <div className="d-flex align-items-center mb-3">
-                <FaQuestionCircle className="text-success fs-2 me-3" />
-
                 <h1 className="fw-bold mb-0">
                   How can we help you?
                 </h1>
               </div>
 
-              <p className="text-muted fs-5">
+              <p className="">
                 Find answers to your questions about orders, shipping,
                 returns, products and Ayurvedic wellness.
               </p>
             </Col>
 
             <Col lg="5" md="4" className="text-center">
-              <FaLeaf className="text-success display-1" />
+              <FaLeaf className="text-st display-1" />
             </Col>
           </Row>
         </Container>
@@ -65,55 +63,47 @@ const HelpPage = () => {
       {/* Help Categories */}
       <section className="py-5">
         <Container>
-          <div className="text-center mb-5">
+          {/* <div className="text-center mb-5">
             <h2 className="fw-bold">How can we help?</h2>
 
             <p className="text-muted">
               Choose a category to find the information you need.
             </p>
-          </div>
+          </div> */}
 
           <Row className="g-4">
             <Col xs="12" sm="6" lg="3">
-              <Card className="h-100 border-0 shadow-sm">
+              <Card className="h-100 border-0 shadow-sm bg-light" data-aos="zoom-in">
                 <CardBody className="text-center p-4">
-                  <FaShippingFast className="text-success display-6 mb-3" />
+                  <FaShippingFast className="text-st display-6 mb-3" />
 
                   <h5 className="fw-bold">Shipping</h5>
 
                   <p className="text-muted">
                     Track your order and learn about delivery options.
                   </p>
-
-                  <Button color="link" className="text-success">
-                    Learn More <FaChevronRight size={12} />
-                  </Button>
                 </CardBody>
               </Card>
             </Col>
 
             <Col xs="12" sm="6" lg="3">
-              <Card className="h-100 border-0 shadow-sm">
+              <Card className="h-100 border-0 shadow-sm bg-light" data-aos="zoom-in">
                 <CardBody className="text-center p-4">
-                  <FaBoxOpen className="text-success display-6 mb-3" />
+                  <FaBoxOpen className="text-st display-6 mb-3" />
 
                   <h5 className="fw-bold">Orders</h5>
 
                   <p className="text-muted">
                     Get help with orders, payments and order status.
                   </p>
-
-                  <Button color="link" className="text-success">
-                    Learn More <FaChevronRight size={12} />
-                  </Button>
                 </CardBody>
               </Card>
             </Col>
 
             <Col xs="12" sm="6" lg="3">
-              <Card className="h-100 border-0 shadow-sm">
+              <Card className="h-100 border-0 shadow-sm bg-light" data-aos="zoom-in">
                 <CardBody className="text-center p-4">
-                  <FaUndo className="text-success display-6 mb-3" />
+                  <FaUndo className="text-st display-6 mb-3" />
 
                   <h5 className="fw-bold">Returns</h5>
 
@@ -121,27 +111,20 @@ const HelpPage = () => {
                     Learn about returns, refunds and replacements.
                   </p>
 
-                  <Button color="link" className="text-success">
-                    Learn More <FaChevronRight size={12} />
-                  </Button>
                 </CardBody>
               </Card>
             </Col>
 
             <Col xs="12" sm="6" lg="3">
-              <Card className="h-100 border-0 shadow-sm">
+              <Card className="h-100 border-0 shadow-sm bg-light" data-aos="zoom-in">
                 <CardBody className="text-center p-4">
-                  <FaLeaf className="text-success display-6 mb-3" />
+                  <FaLeaf className="text-st display-6 mb-3" />
 
                   <h5 className="fw-bold">Products</h5>
 
                   <p className="text-muted">
                     Learn more about our Ayurvedic products and ingredients.
                   </p>
-
-                  <Button color="link" className="text-success">
-                    Learn More <FaChevronRight size={12} />
-                  </Button>
                 </CardBody>
               </Card>
             </Col>
@@ -239,9 +222,9 @@ const HelpPage = () => {
 
           <Row className="g-4">
             <Col xs="12" md="4">
-              <Card className="h-100 border-0 shadow-sm">
+              <Card className="h-100 border-0 shadow-sm" data-aos="zoom-in">
                 <CardBody className="text-center p-4">
-                  <FaPhoneAlt className="text-success fs-1 mb-3" />
+                  <FaPhoneAlt className="text-st fs-1 mb-3" />
 
                   <h5 className="fw-bold">Call Us</h5>
 
@@ -249,7 +232,7 @@ const HelpPage = () => {
                     Speak directly with our support team.
                   </p>
 
-                  <Button color="success">
+                  <Button className="btn btn-primary btn-sm">
                     Call Support
                   </Button>
                 </CardBody>
@@ -257,9 +240,9 @@ const HelpPage = () => {
             </Col>
 
             <Col xs="12" md="4">
-              <Card className="h-100 border-0 shadow-sm">
+              <Card className="h-100 border-0 shadow-sm" data-aos="zoom-in">
                 <CardBody className="text-center p-4">
-                  <FaEnvelope className="text-success fs-1 mb-3" />
+                  <FaEnvelope className="text-st fs-1 mb-3" />
 
                   <h5 className="fw-bold">Email Us</h5>
 
@@ -267,7 +250,7 @@ const HelpPage = () => {
                     Send us your questions by email.
                   </p>
 
-                  <Button color="success">
+                  <Button className="btn btn-primary btn-sm">
                     Email Support
                   </Button>
                 </CardBody>
@@ -275,9 +258,9 @@ const HelpPage = () => {
             </Col>
 
             <Col xs="12" md="4">
-              <Card className="h-100 border-0 shadow-sm">
+              <Card className="h-100 border-0 shadow-sm" data-aos="zoom-in">
                 <CardBody className="text-center p-4">
-                  <FaWhatsapp className="text-success fs-1 mb-3" />
+                  <FaWhatsapp className="text-st fs-1 mb-3" />
 
                   <h5 className="fw-bold">WhatsApp</h5>
 
@@ -285,7 +268,7 @@ const HelpPage = () => {
                     Chat with our support team on WhatsApp.
                   </p>
 
-                  <Button color="success">
+                 <Button className="btn btn-primary btn-sm">
                     WhatsApp Us
                   </Button>
                 </CardBody>
@@ -314,7 +297,7 @@ const HelpPage = () => {
             </Col>
 
             <Col md="4" className="text-center text-md-end">
-              <Button color="success">
+              <Button className="btn btn-primary">
                 Explore Products
                 <FaChevronRight className="ms-2" />
               </Button>

@@ -203,4 +203,7 @@
    left: -100px !important;
    box-shadow: 0 6px 18px rgba(0,0,0,0.15) ;
    }
+   .st-btn {
+    font-size: 12px !important;
+   }
 }

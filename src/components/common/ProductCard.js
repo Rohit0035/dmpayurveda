@@ -151,7 +151,7 @@ const ProductCard = ({ product }) => {
                 >
 
                     <Button
-                        className="btn btn-primary px-2 py-2 w-75 fw-bold rounded-3"
+                        className="btn btn-primary px-2 py-2 w-75 fw-bold rounded-3 st-btn"
                     >
                         ADD TO CART
                     </Button>

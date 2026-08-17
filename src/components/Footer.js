@@ -194,7 +194,7 @@ const Footer = () => {
               </Link>
 
               <Link
-                href="/offers"
+                href="/offer"
                 className="small text-decoration-none"
                 style={{ color: "#F3E4CE" }}
               >
@@ -206,7 +206,7 @@ const Footer = () => {
               </Link>
 
               <Link
-                href="/build-your-box"
+                href="/build-your-own-box"
                 className="small text-decoration-none"
                 style={{ color: "#F3E4CE" }}
               >
@@ -245,7 +245,7 @@ const Footer = () => {
             <div className="d-flex flex-column gap-2">
 
               <Link
-                href="/categories/oil"
+                href="/collections"
                 className="small text-decoration-none"
                 style={{ color: "#F3E4CE" }}
               >
@@ -257,7 +257,7 @@ const Footer = () => {
               </Link>
 
               <Link
-                href="/categories/capsule"
+                href="/collections"
                 className="small text-decoration-none"
                 style={{ color: "#F3E4CE" }}
               >
@@ -269,7 +269,7 @@ const Footer = () => {
               </Link>
 
               <Link
-                href="/categories/powder"
+                href="/collections"
                 className="small text-decoration-none"
                 style={{ color: "#F3E4CE" }}
               >
@@ -281,7 +281,7 @@ const Footer = () => {
               </Link>
 
               <Link
-                href="/categories/majoon"
+                href="/collections"
                 className="small text-decoration-none"
                 style={{ color: "#F3E4CE" }}
               >
@@ -294,14 +294,14 @@ const Footer = () => {
 
             </div>
 
-            <h6
+            {/* <h6
               className="fw-bold mt-4 mb-3"
               style={{ color: "#E6CFB1" }}
             >
               Wellness
-            </h6>
+            </h6> */}
 
-            <div className="d-flex flex-column gap-2">
+            {/* <div className="d-flex flex-column gap-2">
 
               <Link
                 href="/about"
@@ -319,7 +319,7 @@ const Footer = () => {
                 Ayurveda Blog
               </Link>
 
-            </div>
+            </div> */}
 
           </div>
 
@@ -426,13 +426,13 @@ const Footer = () => {
 
           <div className="d-flex flex-wrap justify-content-center gap-3 mb-3">
 
-            <Link
+            {/* <Link
               href="/about"
               className="small text-decoration-none"
               style={{ color: "#F3E4CE" }}
             >
               About Us
-            </Link>
+            </Link> */}
 
             <Link
               href="/privacy-policy"
